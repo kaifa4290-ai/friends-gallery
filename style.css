@@ -1,0 +1,504 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #1e1e1e;
+    font-family: sans-serif;
+    color: #a0a0a0;
+    line-height: 1.6;
+}
+
+/* Layout */
+.main-container{
+    max-width: 1100px;
+    display:grid;
+    grid-template-columns: 350px 1fr;
+    padding-top: 40px;
+    gap: 40px;
+    margin: auto;
+}
+
+/* Sidebar */
+.sidepart{
+    height: 90vh;
+    background: rgba(42,42,42,0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    position: sticky;
+    top: 40px;
+    box-shadow: 0 0 25px rgba(255,191,0,0.08);
+}
+
+/* Right Content */
+.rightpart{
+    background: rgba(42,42,42,0.9);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+/* Profile */
+.about{
+    text-align: center;
+}
+.about img{
+   height: 150px;
+   width: 150px;
+   border-radius: 50%;
+   border: 4px solid #ffbf00;
+   box-shadow: 0 0 20px rgba(255,191,0,0.4);
+   transition: 0.4s;
+}
+.about img:hover{
+    transform: scale(1.05);
+}
+h2{
+    font-size: 28px;
+    margin-top: 20px;
+}
+.about h3{
+    font-size: 18px;
+    background-color: #1e1e1e;
+    color: #ffbf00;
+    border: 1px solid #3a3a3a;
+    padding: 4px 10px;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+/* Contact */
+.contact{
+    border-top: 2px solid #3a3a3a;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+.label{
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 0.9rem;
+}
+
+/* Social icons sidebar */
+.media{
+    border-top: 2px solid #3a3a3a;
+    margin-top: 30px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+.media a{
+    height: 45px;
+    width: 45px;
+    background: #1e1e1e;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 45px;
+    transition: 0.3s;
+}
+.media a:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(255,191,0,0.4);
+}
+
+/* Navigation */
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: #a0a0a0;
+    font-weight: 500;
+    position: relative;
+}
+nav a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background: #ffbf00;
+    transition: 0.3s;
+}
+nav a:hover::after,
+nav a.active::after{
+    width: 100%;
+}
+nav a:hover{
+    color: #ffbf00;
+}
+
+/* Headings */
+.heading{
+    color: #fff;
+    font-size: 1.6rem;
+}
+.line{
+    width: 60px;
+    height: 4px;
+    background-color: #ffbf00;
+    margin: 10px 0 20px;
+}
+
+/* Friend Cards */
+.shivam{
+    display: flex;
+    gap: 20px;
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #3a3a3a;
+    margin-bottom: 35px;
+    transition: 0.3s;
+    margin-top: 25px;
+}
+.shivam:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(255,191,0,0.1);
+}
+.post{
+    height: 180px;
+    width: 180px;
+    border-radius: 15px;
+    border: 3px solid #3a3a3a;
+   box-shadow: 0 0 20px rgba(255,191,0,0.4);
+    object-fit: cover;
+}
+.fabout{
+    color: #ffbf00;
+    margin-bottom: 8px;
+}
+.finfo{
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+/* Friend social */
+.friend-social{
+    margin-top: 10px;
+}
+.friend-social a{
+    text-decoration: none;
+    margin-right: 10px;
+    font-size: 14px;
+    color: white;
+    background: #333;
+    padding: 6px 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.friend-social a:hover{
+    background: #ffbf00;
+    color: black;
+}
+
+.space{
+    border-bottom: 4px solid #3a3a3a;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+.about-me{
+    margin-bottom: 25px;
+      color: #e0e0e0;
+    font-size: 1.2rem;
+    /* line-height: 1.2; */
+    letter-spacing: 1.2px;
+    font-weight: 500;
+    text-align: justify;
+}
+/* .memory{
+    border-top: 5px solid #3a3a3a;
+}
+.memory .heading{
+    margin-top: 25px;
+}
+
+.video{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+} */
+ /* 
+   Friends Memory Section
+ */
+/* 
+   VIDEO SHOWCASE MAGIC
+ */
+
+.video-showcase{
+    margin-top: 60px;
+}
+
+.video-intro{
+    color: #e0e0e0;
+    max-width: 650px;
+    margin-bottom: 35px;
+    font-size: 1.05rem;
+}
+
+/* Grid */
+.video-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* Card */
+.video-card{
+    position: relative;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #000;
+    border: 2px solid transparent;
+    transition: 0.4s ease;
+    animation: borderGlow 3s linear infinite;
+}
+
+/* Video */
+.video-card video{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    filter: grayscale(25%);
+    transition: 0.4s ease;
+}
+
+/* Hover effects */
+.video-card:hover video{
+    transform: scale(1.08);
+    filter: grayscale(0%);
+}
+
+.video-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(255,191,0,0.35);
+}
+
+/* Golden Border Animation */
+@keyframes borderGlow{
+    0%{border-color:#ffbf00;}
+    50%{border-color:#3a3a3a;}
+    100%{border-color:#ffbf00;}
+}
+
+/* Play Button */
+.play-btn{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.6);
+    color: #ffbf00;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    box-shadow: 0 0 20px rgba(255,191,0,0.6);
+}
+
+/* video ke andar text*/
+.video-text{
+    padding: 12px;
+    text-align: center;
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    background: #1e1e1e;
+}
+
+/* Scroll Ani.. */
+.reveal{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.reveal.active{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 
+   GROUP PHOTO SHOWCASE*/
+
+.group-showcase{
+    margin-top: 80px;
+}
+
+.group-intro{
+    color: #e0e0e0;
+    max-width: 700px;
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+}
+
+/* Card */
+.group-card{
+    position: relative;
+    max-width: 700px;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 3px solid #ffbf00;
+    box-shadow: 0 15px 40px rgba(255,191,0,0.35);
+    transition: 0.4s ease;
+}
+
+.group-card img{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+/* Hover effect */
+.group-card:hover img{
+    transform: scale(1.06);
+}
+
+/* Overlay text */
+.group-overlay{
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+}
+
+.group-overlay h3{
+    color: #ffbf00;
+    font-size: 1.6rem;
+}
+
+.group-overlay span{
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+}
+video{
+    max-width: 100%;
+    height: auto;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsible kaam  */
+@media (min-width: 1200px){
+
+    .video-card video{
+        height: 260px;
+    }
+
+    .group-card{
+        max-width: 800px;
+    }
+
+    .group-card img{
+        height: 420px;
+    }
+}
+
+/* ye mobile ke liye ... */
+@media (max-width: 600px){
+
+    body{
+        font-size: 14px;
+    }
+
+    .main-container{
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .sidepart{
+        position: relative;
+        height: auto;
+        top: 0;
+    }
+
+    nav{
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /* Friends card */
+    .shivam{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .post{
+        width: 100%;
+        height: auto;
+    }
+
+    /* Video section */
+    .video-card video{
+        height: 200px;
+    }
+
+    .play-btn{
+        height: 55px;
+        width: 55px;
+        font-size: 22px;
+    }
+
+    /* Group photo */
+    .group-card img{
+        height: 260px;
+    }
+
+    .group-overlay h3{
+        font-size: 1.3rem;
+    }
+}
+/* tab ke liye.. */
+
+@media (max-width: 992px){
+
+    .main-container{
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+
+    .sidepart{
+        position: relative;
+        height: auto;
+    }
+
+    nav{
+        justify-content: center;
+    }
+
+    .video-card video{
+        height: 220px;
+    }
+
+    .group-card img{
+        height: 320px;
+    }
+}
